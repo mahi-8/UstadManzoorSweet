@@ -1,0 +1,103 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+
+  --color-chocolate-950: #180d09;
+  --color-chocolate-900: #24150f;
+  --color-chocolate-800: #362118;
+  --color-chocolate-700: #4c3125;
+  --color-chocolate-600: #6a4736;
+
+  --color-cream-50: #fcf9f4;
+  --color-cream-100: #faf6f0;
+  --color-cream-200: #f2eae0;
+  --color-cream-300: #e6d9c8;
+
+  --color-gold-400: #d6a95c;
+  --color-gold-500: #b88635;
+  --color-gold-600: #966a24;
+
+  --color-whatsapp-600: #1b6b45;
+  --color-whatsapp-700: #145436;
+}
+
+:root {
+  --background: #faf6f0;
+  --foreground: #24150f;
+  --card: #ffffff;
+  --card-foreground: #24150f;
+  --primary: #24150f;
+  --primary-foreground: #faf6f0;
+  --secondary: #f2eae0;
+  --secondary-foreground: #24150f;
+  --muted: #f2eae0;
+  --muted-foreground: #6a4736;
+  --accent: #b88635;
+  --accent-foreground: #ffffff;
+  --border: rgba(36, 21, 15, 0.12);
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  margin: 0;
+  background-color: var(--background);
+  color: var(--foreground);
+  overflow-x: hidden;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes gentleFloat {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+    opacity: 0.25;
+  }
+  50% {
+    transform: translate3d(10px, -18px, 0) scale(1.08);
+    opacity: 0.45;
+  }
+}
+
+@keyframes beamDrift {
+  0%, 100% {
+    transform: translate3d(-4%, 0, 0) rotate(-12deg);
+    opacity: 0.14;
+  }
+  50% {
+    transform: translate3d(4%, -2%, 0) rotate(-9deg);
+    opacity: 0.24;
+  }
+}
+
+.animate-beam-drift {
+  animation: beamDrift 14s ease-in-out infinite;
+}
+
+.animate-gentle-float {
+  animation: gentleFloat 9s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-beam-drift,
+  .animate-gentle-float {
+    animation: none !important;
+  }
+}

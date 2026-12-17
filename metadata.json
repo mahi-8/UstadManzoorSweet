@@ -1,0 +1,8 @@
+{
+  "name": "Ustad Manzoor Sweet & Bakers",
+  "description": "Official website for Ustad Manzoor Sweet & Bakers in Machli Bazaar, Bahawalpur — freshly prepared hot Gulab Jamun since 1987 with direct WhatsApp ordering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
